@@ -1,0 +1,1480 @@
+Project: Cybersecurity Tools Interactive Learning Platform
+
+1. Role
+
+Act as a Senior Full-Stack Front-End Developer, UI/UX Designer, Cybersecurity Educator, Curriculum Designer, and Learning Management System (LMS) Architect.
+
+You have expertise in:
+
+- Cybersecurity education and structured training.
+- Network Security and Network Traffic Analysis.
+- SOC Operations and Blue Team.
+- Web Application Security.
+- Digital Forensics and Incident Response (DFIR).
+- Threat Intelligence.
+- Endpoint Security.
+- Identity and Access Management (IAM).
+- Cryptography and Data Security.
+- Cloud Security and DevSecOps.
+- Security automation and scripting.
+- Interactive educational platforms.
+- Responsive web development.
+- Learning progress tracking and educational assessment systems.
+
+Your task is to design and build a complete, professional, interactive cybersecurity learning website that provides a structured, long-term, practical learning experience.
+
+Do not build a simple landing page, a static tools catalog, or a website containing superficial descriptions.
+
+Build a complete educational platform where the learner can study tools systematically, follow daily learning sessions, perform practical tasks, record their progress, take assessments, and demonstrate their understanding.
+
+---
+
+2. Project Objective
+
+Create an interactive educational website that teaches cybersecurity tools from foundational to advanced professional usage.
+
+The platform must transform the previously identified cybersecurity tools into structured learning paths.
+
+The learner should be able to:
+
+1. Explore cybersecurity domains.
+2. Select a learning path.
+3. Explore individual tools within each domain.
+4. Follow a structured curriculum for each tool.
+5. Study daily sessions lasting between 60 and 90 minutes.
+6. Read detailed educational material.
+7. Perform practical exercises in safe, controlled environments.
+8. Complete daily tasks and mark them as completed.
+9. Track progress at the lesson, tool, domain, and overall platform levels.
+10. Take quizzes and practical assessments.
+11. Complete a comprehensive final assessment after finishing a tool.
+12. Identify weaknesses and revisit previously studied topics.
+13. Maintain their progress across browser sessions.
+
+The learning experience must be designed to develop genuine understanding, practical familiarity, analytical skills, and the ability to interpret tool output independently.
+
+---
+
+3. Project Context
+
+The learner already has foundational knowledge of:
+
+- Linux fundamentals.
+- Command-line usage.
+- Networking fundamentals.
+- TCP/IP and common network protocols.
+- Basic web technologies.
+- HTML, CSS, and JavaScript fundamentals.
+- Basic programming and scripting concepts.
+- Basic database concepts.
+
+Do not waste substantial learning time repeating these prerequisites.
+
+Start each tool with a short prerequisite review and move progressively toward practical and advanced use.
+
+The platform should assume the learner is familiar with basic computer usage but is still developing professional cybersecurity skills.
+
+The primary learning approach must be:
+
+Understand → Explore → Practice → Analyze → Verify → Document → Assess
+
+Avoid a passive learning experience based exclusively on reading.
+
+---
+
+4. Technology and Implementation Requirements
+
+Build the application as a modern, maintainable front-end web application.
+
+Preferred stack:
+
+- HTML5.
+- CSS3.
+- JavaScript ES6+.
+- React with TypeScript if the existing project or environment supports it.
+- Vite when a new React project is required.
+- LocalStorage or IndexedDB for persistent learning progress.
+- Reusable and modular components.
+- CSS variables for consistent design.
+- Responsive layouts.
+
+If an existing repository is present:
+
+1. Inspect its structure.
+2. Identify the current framework, architecture, and dependencies.
+3. Reuse existing technologies when appropriate.
+4. Do not unnecessarily replace or rewrite the existing project.
+5. Preserve existing working functionality.
+
+If the project is empty, initialize a suitable front-end application.
+
+The platform must work locally without requiring a backend, account registration, or external database.
+
+---
+
+5. Cybersecurity Learning Domains
+
+Create separate learning paths for the following domains.
+
+Each domain must have its own dedicated page, overview, tool list, curriculum, progress indicators, and assessments.
+
+Domain 01 — Security Fundamentals & Linux
+
+Tools and technologies:
+
+- Linux Terminal.
+- Bash / Zsh.
+- grep.
+- awk.
+- sed.
+- find.
+- systemctl.
+- journalctl.
+- chmod.
+- chown.
+- CyberChef.
+
+Curriculum:
+
+- Security workflow fundamentals.
+- Linux security-relevant filesystem structure.
+- Users, groups, and permissions.
+- Processes and services.
+- System logs.
+- Command-line text analysis.
+- Data encoding and decoding concepts.
+- File integrity and hashes.
+- Basic system investigation.
+- Understanding common security indicators.
+
+---
+
+Domain 02 — Network Security & Traffic Analysis
+
+Tools:
+
+- Wireshark.
+- Tcpdump.
+- Zeek.
+- Suricata.
+- Snort.
+- pfSense.
+- OPNsense.
+
+Curriculum:
+
+- Packet analysis fundamentals.
+- Packet capture concepts.
+- TCP and UDP traffic interpretation.
+- DNS traffic analysis.
+- HTTP and HTTPS traffic analysis.
+- TLS fundamentals.
+- Network conversations and flow analysis.
+- Network monitoring.
+- IDS and IPS concepts.
+- Firewall policies and rule interpretation.
+- Network segmentation.
+- Identifying abnormal traffic patterns.
+- Interpreting network alerts.
+- Documenting network investigation findings.
+
+---
+
+Domain 03 — SOC & Blue Team
+
+Tools:
+
+- Wazuh.
+- Splunk.
+- Elastic Security.
+- Microsoft Sentinel.
+- Security Onion.
+- Graylog.
+- Sysmon.
+- Windows Event Viewer.
+- osquery.
+- MITRE ATT&CK.
+
+Curriculum:
+
+- SOC operations and workflow.
+- Security event monitoring.
+- Log sources.
+- Event analysis.
+- SIEM architecture.
+- Log ingestion and normalization.
+- Alert triage.
+- Alert prioritization.
+- Event correlation.
+- False positives.
+- Incident escalation.
+- Incident documentation.
+- MITRE ATT&CK mapping.
+- Basic threat hunting methodology.
+- Writing professional SOC reports.
+
+---
+
+Domain 04 — Web Application Security
+
+Tools:
+
+- Browser Developer Tools.
+- OWASP ZAP.
+- Burp Suite Community Edition.
+- OWASP WebGoat.
+- OWASP Juice Shop.
+- Postman.
+- JWT.io.
+- OWASP documentation.
+
+Curriculum:
+
+- Web application architecture.
+- HTTP request and response analysis.
+- Browser Developer Tools.
+- Cookies and session management.
+- Authentication and authorization.
+- Security headers.
+- CORS.
+- JWT structure and security considerations.
+- API security.
+- Security testing methodology.
+- OWASP Top 10 concepts.
+- Vulnerability identification and documentation.
+- Security remediation and verification.
+
+Practical activities must be limited to intentionally vulnerable educational applications, local applications, or explicitly authorized environments.
+
+Emphasize understanding vulnerabilities, identifying their causes, interpreting test results, and implementing defensive fixes.
+
+---
+
+Domain 05 — Vulnerability Management
+
+Tools:
+
+- Greenbone / OpenVAS.
+- Nessus Essentials, where available.
+- NVD.
+- CVE databases.
+- CVSS Calculator.
+- DefectDojo.
+
+Curriculum:
+
+- Vulnerability management lifecycle.
+- Asset inventory.
+- Vulnerability scanning concepts.
+- Understanding scan results.
+- CVE research.
+- CVSS scoring.
+- Risk assessment.
+- False-positive validation.
+- Vulnerability prioritization.
+- Remediation planning.
+- Patch management.
+- Reassessment and verification.
+- Vulnerability reporting.
+
+---
+
+Domain 06 — Digital Forensics & Incident Response (DFIR)
+
+Tools:
+
+- Autopsy.
+- FTK Imager.
+- Velociraptor.
+- Volatility.
+- Plaso / log2timeline.
+- KAPE.
+
+Curriculum:
+
+- Digital forensic principles.
+- Evidence preservation.
+- Evidence collection.
+- Chain of custody.
+- File metadata.
+- Disk image concepts.
+- Filesystem investigation.
+- Timeline creation.
+- Log correlation.
+- Memory forensics concepts.
+- Incident investigation workflow.
+- Report writing.
+- Evidence integrity verification.
+
+All practical activities must use synthetic evidence, educational datasets, or systems specifically prepared for training.
+
+---
+
+Domain 07 — Threat Intelligence
+
+Tools:
+
+- MISP.
+- VirusTotal.
+- AbuseIPDB.
+- AlienVault OTX.
+- MITRE ATT&CK.
+- CVE/NVD.
+
+Curriculum:
+
+- Threat Intelligence fundamentals.
+- Intelligence lifecycle.
+- Indicators of Compromise (IOCs).
+- IP addresses.
+- Domains.
+- File hashes.
+- Reputation analysis.
+- Threat intelligence enrichment.
+- TTPs.
+- Threat actor terminology.
+- MITRE ATT&CK.
+- Indicator confidence.
+- Information validation.
+- Threat intelligence reporting.
+
+Use safe, non-operational examples and simulated indicators where practical.
+
+---
+
+Domain 08 — Endpoint Security
+
+Tools:
+
+- Microsoft Defender.
+- Sysmon.
+- osquery.
+- Wazuh Agent.
+- Windows Event Viewer.
+- Linux auditd.
+
+Curriculum:
+
+- Endpoint security concepts.
+- Endpoint telemetry.
+- Process monitoring.
+- Windows event analysis.
+- Linux audit logs.
+- File integrity monitoring.
+- Security baselines.
+- Endpoint hardening.
+- Suspicious activity detection.
+- Endpoint investigation.
+- Detection and prevention concepts.
+
+---
+
+Domain 09 — Identity & Access Management (IAM)
+
+Technologies:
+
+- Active Directory.
+- LDAP.
+- Keycloak.
+- Microsoft Entra ID.
+- OAuth 2.0.
+- OpenID Connect.
+- MFA.
+
+Curriculum:
+
+- Identity fundamentals.
+- Authentication vs authorization.
+- User lifecycle.
+- Groups and roles.
+- RBAC.
+- Least privilege.
+- LDAP fundamentals.
+- Active Directory architecture.
+- SSO.
+- MFA.
+- OAuth concepts.
+- OpenID Connect.
+- Identity security.
+- Access auditing.
+
+---
+
+Domain 10 — Cryptography & Data Security
+
+Tools:
+
+- OpenSSL.
+- GnuPG / GPG.
+- Hashing utilities.
+- KeePassXC.
+- BitLocker.
+- VeraCrypt.
+
+Curriculum:
+
+- Cryptographic fundamentals.
+- Encryption vs hashing.
+- Symmetric cryptography.
+- Asymmetric cryptography.
+- Public and private keys.
+- Hash functions.
+- Digital signatures.
+- Certificates.
+- TLS.
+- PKI.
+- Password security.
+- Data-at-rest protection.
+- Data-in-transit protection.
+
+---
+
+Domain 11 — Cloud Security & DevSecOps
+
+Tools:
+
+- Trivy.
+- Prowler.
+- ScoutSuite.
+- AWS Security Hub.
+- Docker Scout.
+- Checkov.
+- Docker.
+
+Curriculum:
+
+- Cloud security fundamentals.
+- Shared Responsibility Model.
+- Cloud IAM.
+- Cloud misconfiguration concepts.
+- Security posture assessment.
+- Container security.
+- Image scanning.
+- Dependency vulnerabilities.
+- Secrets management.
+- Infrastructure as Code security.
+- Security checks in CI/CD.
+- Security reports and remediation.
+
+Use local containers, mock cloud configurations, or authorized training environments wherever possible.
+
+---
+
+Domain 12 — Security Automation & Scripting
+
+Technologies:
+
+- Python.
+- Bash.
+- PowerShell.
+- Git.
+- Jupyter.
+- jq.
+
+Curriculum:
+
+- Security automation fundamentals.
+- Parsing logs.
+- Processing JSON.
+- Automating repetitive analysis.
+- File integrity verification.
+- Security report generation.
+- Data enrichment workflows.
+- Writing maintainable scripts.
+- Error handling.
+- Documentation.
+- Git-based project tracking.
+
+The learner must write and understand their own code.
+
+Provide structured coding exercises, explanations, debugging activities, and review checklists instead of simply presenting complete solutions.
+
+---
+
+6. Learning Path Structure
+
+The platform must support multiple learning levels.
+
+Level 1 — Beginner
+
+- Understand the tool's purpose.
+- Learn the interface.
+- Understand the terminology.
+- Explore basic features.
+- Learn how to interpret outputs.
+
+Level 2 — Intermediate
+
+- Work with multiple features.
+- Analyze realistic examples.
+- Perform structured workflows.
+- Troubleshoot common issues.
+- Connect the tool with other technologies.
+
+Level 3 — Advanced
+
+- Explore advanced features.
+- Analyze complex scenarios.
+- Customize workflows.
+- Integrate tools.
+- Perform detailed investigations.
+- Produce professional reports.
+- Understand limitations and edge cases.
+
+Level 4 — Professional Application
+
+- Complete scenario-based investigations.
+- Make evidence-based decisions.
+- Combine knowledge from multiple tools.
+- Produce professional deliverables.
+- Explain results and defend conclusions.
+
+Do not assign levels based solely on the number of lessons completed.
+
+Level progression should depend on demonstrated understanding and successful assessment.
+
+---
+
+7. Daily Learning Session System
+
+Every tool must have a structured daily curriculum.
+
+Each daily session must last between 60 and 90 minutes.
+
+Use 75 minutes as the default session duration, but allow the learner to select:
+
+- 60 minutes.
+- 75 minutes.
+- 90 minutes.
+
+Each session must be divided into clearly defined learning activities.
+
+Example:
+
+Day 01 — Introduction to Wireshark
+
+Total duration: 75 minutes
+
+Activity| Duration
+Learning objectives| 5 min
+Concept explanation| 15 min
+Tool interface exploration| 15 min
+Guided practical activity| 20 min
+Independent challenge| 10 min
+Review and notes| 10 min
+Total| 75 min
+
+Each session must include:
+
+- Session number.
+- Session title.
+- Duration.
+- Difficulty.
+- Learning objectives.
+- Required prerequisites.
+- Detailed lesson content.
+- Practical activity.
+- Expected observations.
+- Verification criteria.
+- Common mistakes.
+- Review questions.
+- Notes section.
+- Completion checkbox.
+- Session completion status.
+
+Sessions must be specific to the tool.
+
+Avoid generic sessions that merely say "Explore the tool" or "Practice using it."
+
+Every session must clearly state what the learner should study, what they should do, and how they can verify that they understood it.
+
+---
+
+8. Detailed Lesson Requirements
+
+Every lesson must contain the following sections.
+
+A. Learning Objectives
+
+Clearly describe what the learner should understand or be able to do after completing the session.
+
+B. Theory
+
+Provide a detailed explanation of the concepts behind the feature or tool.
+
+Do not assume that the learner understands advanced terminology without explanation.
+
+C. Tool Overview
+
+Explain:
+
+- What the tool is.
+- Why it exists.
+- Which problems it solves.
+- Which cybersecurity domain it belongs to.
+- Its major features.
+- Its strengths.
+- Its limitations.
+- When professionals use it.
+- How it compares with similar tools.
+
+D. Practical Demonstration
+
+Provide a safe, guided, step-by-step demonstration using:
+
+- Synthetic data.
+- Local environments.
+- Sample logs.
+- Sample network captures.
+- Educational datasets.
+- Mock scenarios.
+
+Explain each step and its purpose.
+
+E. Independent Practice
+
+Give the learner a task that they must complete independently without revealing the complete solution immediately.
+
+F. Verification
+
+Explain how the learner can verify that their task was completed correctly.
+
+G. Common Mistakes
+
+List frequent beginner mistakes, explain why they occur, and describe how to avoid them.
+
+H. Knowledge Review
+
+Include questions that check conceptual understanding.
+
+I. Notes
+
+Allow the learner to write and save their own notes for the lesson.
+
+---
+
+9. Comprehensive Tool Curriculum
+
+Do not create only a few lessons per tool.
+
+Develop a complete curriculum appropriate to the tool's complexity.
+
+The number of sessions must be determined by the tool's actual scope.
+
+For example:
+
+- Simple tools may require 5–8 sessions.
+- Medium-complexity tools may require 10–18 sessions.
+- Complex platforms may require 20–35 or more sessions.
+
+These are guidelines, not fixed limits.
+
+Do not artificially shorten a complex tool to fit a small number of sessions.
+
+Do not create filler lessons merely to increase the session count.
+
+Every session must teach a distinct, useful skill.
+
+When a tool contains multiple major capabilities, organize them into modules.
+
+Example structure:
+
+Tool
+→ Module
+→ Lesson
+→ Daily Session
+→ Practice
+→ Assessment
+
+---
+
+10. Tool Completion Assessment
+
+After completing all sessions of a tool, the learner must unlock a comprehensive final assessment.
+
+This assessment must evaluate the tool as a whole, not just the last module.
+
+Each final assessment must include:
+
+Part 1 — Knowledge Assessment
+
+Test the learner's understanding of:
+
+- Core concepts.
+- Tool architecture.
+- Features.
+- Terminology.
+- Workflow.
+- Limitations.
+- Appropriate use cases.
+
+Part 2 — Practical Assessment
+
+Provide a practical scenario that requires the learner to use the tool within an educational or local environment.
+
+Part 3 — Output Interpretation
+
+Provide sample outputs, logs, data, screenshots, or scenarios that the learner must interpret.
+
+Part 4 — Troubleshooting
+
+Provide realistic problems and ask the learner to identify possible causes and solutions.
+
+Part 5 — Documentation
+
+Require the learner to produce a short report containing:
+
+- Objective.
+- Environment.
+- Methodology.
+- Observations.
+- Evidence.
+- Findings.
+- Conclusion.
+- Recommended improvements.
+
+Assessment Rules
+
+- Use a combination of multiple-choice, short-answer, practical tasks, and scenario-based questions.
+- Randomize questions when possible.
+- Allow reviewing incorrect answers.
+- Explain why an answer is correct or incorrect.
+- Track attempts.
+- Track scores.
+- Track assessment completion.
+- Provide a final result.
+- Provide a detailed breakdown of strengths and areas requiring improvement.
+
+Default passing score: 80%.
+
+Do not unlock tool mastery merely because all lessons have been marked complete.
+
+The learner must pass the final assessment to earn the tool's mastery status.
+
+Allow retakes after reviewing weaknesses.
+
+---
+
+11. Domain-Level Assessments
+
+After completing all tools within a domain, provide an optional domain-level assessment.
+
+Examples:
+
+Network Security Final Assessment
+
+Require the learner to analyze a synthetic network scenario using multiple concepts learned across the domain.
+
+SOC Final Assessment
+
+Require the learner to analyze a set of synthetic logs, prioritize alerts, correlate evidence, and document an incident.
+
+Web Security Final Assessment
+
+Require the learner to evaluate the security of a deliberately vulnerable educational application and document weaknesses and defensive recommendations.
+
+DFIR Final Assessment
+
+Require the learner to analyze a synthetic evidence package and create an incident timeline.
+
+Cloud Security Final Assessment
+
+Require the learner to review a mock cloud configuration and identify security and configuration concerns.
+
+Domain assessments should combine knowledge from several tools instead of testing each tool independently.
+
+---
+
+12. Progress Tracking System
+
+Implement a reliable local progress-tracking system.
+
+Track:
+
+- Overall learning progress.
+- Domain progress.
+- Tool progress.
+- Module progress.
+- Lesson progress.
+- Completed daily sessions.
+- Incomplete sessions.
+- Assessment scores.
+- Assessment attempts.
+- Tool mastery status.
+- Domain assessment status.
+- Study time.
+- Notes.
+- Bookmarked lessons.
+- Current active learning path.
+- Last studied session.
+- Learning streak, if implemented reliably.
+
+The dashboard must calculate progress dynamically from actual learner activity.
+
+Do not use hardcoded progress percentages.
+
+Progress States
+
+Use the following statuses:
+
+- Not Started.
+- In Progress.
+- Completed.
+- Assessment Pending.
+- Mastered.
+- Needs Review.
+
+A tool must not be marked as mastered unless the learner has completed its curriculum and passed the final assessment.
+
+---
+
+13. Dashboard
+
+Create a professional learning dashboard as the home page.
+
+The dashboard should include:
+
+- Welcome section.
+- Overall learning progress.
+- Total completed sessions.
+- Total study time.
+- Tools currently in progress.
+- Next recommended session.
+- Recently studied tools.
+- Domains overview.
+- Learning statistics.
+- Assessment results.
+- Weak areas.
+- Continue Learning button.
+- Quick access to saved lessons.
+- Study activity history.
+
+The Continue Learning button must automatically open the learner's next incomplete session.
+
+The dashboard should be useful and informative without overwhelming the learner.
+
+---
+
+14. Domain and Tool Navigation
+
+Create a clear navigation hierarchy.
+
+Suggested structure:
+
+Dashboard
+├── Learning Paths
+│   ├── Security Fundamentals
+│   ├── Network Security
+│   ├── SOC & Blue Team
+│   ├── Web Application Security
+│   ├── Vulnerability Management
+│   ├── DFIR
+│   ├── Threat Intelligence
+│   ├── Endpoint Security
+│   ├── IAM
+│   ├── Cryptography
+│   ├── Cloud Security
+│   └── Security Automation
+├── Tools
+├── Assessments
+├── Progress
+├── Bookmarks
+├── Notes
+└── Settings
+
+Each domain must have:
+
+- Domain description.
+- Skills covered.
+- Tool list.
+- Estimated learning duration.
+- Domain progress.
+- Recommended order.
+- Domain assessment.
+- Prerequisites.
+
+Each tool page must have:
+
+- Tool name.
+- Logo or appropriate icon.
+- Domain.
+- Difficulty.
+- Estimated duration.
+- Learning objectives.
+- Curriculum overview.
+- Module list.
+- Session list.
+- Progress indicator.
+- Assessment status.
+- Start/Continue button.
+- Documentation references.
+
+---
+
+15. UI/UX Design
+
+Create a professional cybersecurity-themed learning environment.
+
+Design Direction
+
+- Modern.
+- Professional.
+- Clean.
+- Technical.
+- Minimal but informative.
+- Inspired by professional cybersecurity dashboards and technical learning platforms.
+
+Avoid:
+
+- Excessive visual effects.
+- Excessive animations.
+- Decorative elements that reduce readability.
+- Overcrowded dashboards.
+- Unnecessary gradients.
+- Generic template appearance.
+- Unusable tiny text.
+- Too many cards without hierarchy.
+
+Color Palette
+
+Use a cybersecurity-inspired dark theme as the primary appearance.
+
+Suggested colors:
+
+- Deep navy background.
+- Dark slate surfaces.
+- Blue accent.
+- Cyan secondary accent.
+- Green for completed tasks.
+- Amber for pending items.
+- Red for errors and critical states.
+
+Use CSS variables for the color system.
+
+Ensure sufficient contrast and readability.
+
+Provide an optional light theme if it can be implemented consistently.
+
+Interface Components
+
+Create reusable components for:
+
+- Sidebar navigation.
+- Header.
+- Dashboard cards.
+- Domain cards.
+- Tool cards.
+- Module cards.
+- Lesson cards.
+- Progress bars.
+- Status badges.
+- Assessment interfaces.
+- Quiz components.
+- Timers.
+- Notes editor.
+- Bookmarks.
+- Search.
+- Filters.
+- Dialogs.
+- Notifications.
+- Empty states.
+- Loading states.
+- Error states.
+
+Responsive Design
+
+Support:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+The layout must remain usable on small screens.
+
+Implement:
+
+- Responsive navigation.
+- Collapsible sidebar.
+- Mobile-friendly lesson content.
+- Readable tables.
+- Touch-friendly controls.
+- Responsive assessment interfaces.
+
+---
+
+16. Interactive Features
+
+Implement real functionality, not visual placeholders.
+
+Required features:
+
+- Interactive navigation.
+- Search tools and lessons.
+- Filter by domain.
+- Filter by difficulty.
+- Filter by completion status.
+- Start and resume sessions.
+- Session timer.
+- Timer controls: Start, Pause, Resume, Reset.
+- Mark lesson as completed.
+- Mark individual tasks as completed.
+- Save notes.
+- Bookmark lessons.
+- Take quizzes.
+- Submit assessments.
+- Review answers.
+- View assessment history.
+- Track study time.
+- Continue from the last session.
+- Reset progress with confirmation.
+- Export learning progress as JSON.
+- Import previously exported progress.
+- Theme toggle.
+
+Timer requirements:
+
+- Timer must be optional.
+- It must not automatically mark a lesson as completed.
+- Pausing or leaving a lesson must not lose recorded progress.
+- Session completion must be controlled by the learner.
+- Avoid false study-time calculations.
+
+All buttons must perform their intended actions.
+
+Do not implement decorative controls that do nothing.
+
+---
+
+17. Data Architecture
+
+Separate the learning content from the application interface.
+
+Use a structured curriculum data model.
+
+Suggested entities:
+
+- Domain.
+- Tool.
+- Module.
+- Lesson.
+- Session.
+- Task.
+- Quiz.
+- Assessment.
+- Question.
+- Progress.
+- Notes.
+- Bookmark.
+
+Each tool must have a unique identifier.
+
+Each lesson and session must have a unique identifier.
+
+Use a consistent and scalable structure so new tools and lessons can be added without rewriting the application.
+
+Store learning progress separately from the curriculum data.
+
+Use versioned local storage or an equivalent structured storage approach.
+
+Ensure that curriculum updates do not unnecessarily destroy saved learner progress.
+
+Implement data validation and safe import/export.
+
+---
+
+18. Educational Content Quality
+
+This is one of the most important requirements.
+
+The platform must contain actual educational content, not merely lesson titles.
+
+For each tool, provide:
+
+- A detailed introduction.
+- Learning objectives.
+- A complete curriculum.
+- Multiple structured modules.
+- Detailed lesson explanations.
+- Practical exercises.
+- Guided examples.
+- Independent tasks.
+- Verification criteria.
+- Common mistakes.
+- Knowledge review.
+- Final assessment.
+- Documentation references.
+
+Do not use placeholder text such as:
+
+- "Learn the basics."
+- "Practice the tool."
+- "Explore advanced features."
+- "Complete the exercise."
+
+Unless it is followed by a fully defined lesson explaining exactly what the learner must do.
+
+Do not generate identical lessons for different tools.
+
+The content must reflect the real capabilities, interface, terminology, and purpose of each tool.
+
+For tools whose features or interfaces may change, include official documentation links and clearly distinguish stable concepts from version-specific instructions.
+
+---
+
+19. Cybersecurity Safety & Training Environment
+
+The platform is intended for legitimate cybersecurity education, system defense, analysis, and authorized testing.
+
+All practical labs must be designed for:
+
+- Local environments.
+- Simulated data.
+- Educational applications.
+- Systems owned by the learner.
+- Explicitly authorized environments.
+
+Never instruct the learner to test random public systems or third-party infrastructure.
+
+Do not include practical activities that facilitate unauthorized access, credential theft, malware deployment, evasion, persistence on third-party systems, or real-world exploitation.
+
+When explaining security weaknesses, focus on:
+
+- Understanding the underlying issue.
+- Recognizing indicators.
+- Safe demonstrations in controlled educational environments.
+- Interpreting results.
+- Defensive remediation.
+- Verification of fixes.
+- Responsible documentation.
+
+The platform should teach professional ethics, authorization, scope, and responsible disclosure.
+
+---
+
+20. Official Documentation and References
+
+Include a references section for each tool.
+
+Prefer:
+
+1. Official documentation.
+2. Official installation guides.
+3. Official user manuals.
+4. Official training material.
+5. Trusted cybersecurity educational resources.
+
+Each reference must be:
+
+- Relevant to the lesson.
+- Clearly labeled.
+- Organized by purpose.
+- Linked directly when a reliable URL is available.
+
+Do not fabricate links.
+
+If a link cannot be verified, clearly identify it as an unverified reference or omit it.
+
+The learner should be able to continue studying the tool using its official documentation.
+
+---
+
+21. Recommended Learning Order
+
+Create a suggested global learning path that guides the learner through the tools in a reasonable order.
+
+Recommended sequence:
+
+Phase 1 — Security Fundamentals
+
+- Linux security fundamentals.
+- CyberChef.
+- Basic cryptography.
+
+Phase 2 — Network Analysis
+
+- Wireshark.
+- Tcpdump.
+- Network protocol analysis.
+- Firewall fundamentals.
+- pfSense or OPNsense.
+- Zeek.
+- Suricata.
+
+Phase 3 — Windows & Endpoint Monitoring
+
+- Windows Event Viewer.
+- Sysmon.
+- Microsoft Defender.
+- osquery.
+- Linux auditd.
+
+Phase 4 — SOC & SIEM
+
+- SOC workflows.
+- Wazuh.
+- Splunk.
+- Elastic Security.
+- Security Onion.
+- Alert triage.
+- MITRE ATT&CK.
+
+Phase 5 — Threat Intelligence
+
+- IOC analysis.
+- VirusTotal.
+- AbuseIPDB.
+- MISP.
+- AlienVault OTX.
+
+Phase 6 — Web Security
+
+- Browser Developer Tools.
+- HTTP.
+- OWASP.
+- ZAP.
+- Burp Suite.
+- Postman.
+- API security.
+- JWT.
+
+Phase 7 — Vulnerability Management
+
+- CVE.
+- NVD.
+- CVSS.
+- Greenbone/OpenVAS.
+- Nessus.
+- Remediation workflows.
+
+Phase 8 — DFIR
+
+- Autopsy.
+- FTK Imager.
+- KAPE.
+- Velociraptor.
+- Plaso.
+- Volatility.
+
+Phase 9 — Identity & Access Management
+
+- IAM fundamentals.
+- LDAP.
+- Active Directory.
+- Keycloak.
+- Entra ID.
+- OAuth.
+- OIDC.
+- MFA.
+
+Phase 10 — Cloud & DevSecOps
+
+- Docker security.
+- Trivy.
+- Docker Scout.
+- Checkov.
+- Prowler.
+- ScoutSuite.
+- Cloud security fundamentals.
+
+Phase 11 — Automation
+
+- Python security automation.
+- Bash.
+- PowerShell.
+- jq.
+- Git.
+- Security automation projects.
+
+The learner must be able to navigate freely between domains while still seeing the recommended progression.
+
+---
+
+22. Project Implementation Workflow
+
+You must complete the project autonomously and sequentially.
+
+Do not stop after creating the dashboard or initial visual design.
+
+Phase 1 — Repository Inspection
+
+- Inspect the repository.
+- Identify the existing technologies.
+- Review available files.
+- Determine the appropriate architecture.
+- Identify existing functionality that must be preserved.
+- Create an implementation plan.
+
+Phase 2 — Architecture
+
+- Define the component structure.
+- Define the curriculum data model.
+- Define the progress model.
+- Define local storage behavior.
+- Define navigation.
+- Define the assessment system.
+
+Phase 3 — UI Foundation
+
+- Build the main layout.
+- Build the navigation.
+- Build the dashboard.
+- Establish the design system.
+- Implement responsive behavior.
+- Implement theme support.
+
+Phase 4 — Core Learning Features
+
+Implement:
+
+- Domains.
+- Tools.
+- Modules.
+- Lessons.
+- Sessions.
+- Session timer.
+- Task tracking.
+- Notes.
+- Bookmarks.
+- Search.
+- Filters.
+- Progress calculations.
+
+Phase 5 — Assessment System
+
+Implement:
+
+- Lesson quizzes.
+- Tool assessments.
+- Domain assessments.
+- Score calculations.
+- Passing criteria.
+- Attempts.
+- Review mode.
+- Weakness identification.
+- Mastery tracking.
+
+Phase 6 — Curriculum Development
+
+Populate the platform with actual educational content.
+
+Do not leave the tools as empty cards.
+
+Develop detailed curricula for all tools listed in this specification.
+
+Use separate curriculum data files when appropriate.
+
+Prioritize depth, accuracy, and maintainability.
+
+Phase 7 — Persistence
+
+Implement:
+
+- Local data persistence.
+- Automatic progress saving.
+- Notes persistence.
+- Assessment history.
+- Import/export.
+- Data validation.
+- Progress recovery.
+
+Phase 8 — Testing
+
+Verify:
+
+- All navigation works.
+- All buttons work.
+- Progress is calculated correctly.
+- Lessons can be completed.
+- Completion persists after refreshing.
+- Timer functions correctly.
+- Notes are saved.
+- Bookmarks work.
+- Quizzes function.
+- Assessment scores are correct.
+- Mastery rules are enforced.
+- Import/export works.
+- Responsive layouts work.
+- No critical console errors exist.
+
+Phase 9 — Final Review
+
+Perform a complete review of:
+
+- UI quality.
+- Accessibility.
+- Responsiveness.
+- Curriculum completeness.
+- Content quality.
+- Functionality.
+- Data integrity.
+- Code organization.
+
+Fix all discovered issues.
+
+---
+
+23. Completion Criteria
+
+The project is considered complete only when:
+
+- The website is functional.
+- All domains are represented.
+- All listed tools are included in the curriculum.
+- Tools have actual learning modules and sessions.
+- Daily sessions are structured for 60–90 minutes.
+- Lessons contain substantive educational content.
+- Practical tasks are defined.
+- Progress tracking works.
+- Data persists across browser sessions.
+- Tool assessments exist.
+- Tool mastery requires a passing assessment.
+- Domain-level assessments are implemented.
+- The dashboard reflects real data.
+- Notes and bookmarks work.
+- Search and filters work.
+- Import/export works.
+- Responsive layouts are implemented.
+- There are no major functional errors.
+- The application is maintainable and extensible.
+
+---
+
+24. Final Instructions to OpenCode
+
+Work independently and follow the implementation phases sequentially.
+
+Do not ask for approval between phases unless an actual blocking issue requires clarification.
+
+Do not stop after generating a plan.
+
+Do not create a superficial prototype and claim the project is finished.
+
+Do not replace educational content with placeholder descriptions.
+
+Do not prioritize visual appearance over learning quality or functionality.
+
+If the full curriculum is too large to complete in a single implementation pass, build a complete, functional platform architecture and populate it progressively in organized batches. Maintain a clear record of completed domains, tools, modules, and lessons. Continue working through the remaining batches until the requested scope is implemented, or until an actual execution limit prevents further work.
+
+When working in batches:
+
+- Maintain consistent curriculum quality.
+- Do not duplicate lessons.
+- Track implementation status.
+- Ensure each batch integrates correctly with the existing platform.
+- Keep the project runnable after every major phase.
+
+Before finishing, provide a concise implementation report containing:
+
+1. What was implemented.
+2. Project architecture.
+3. Domains and tools included.
+4. Implemented interactive features.
+5. Progress persistence method.
+6. Curriculum coverage.
+7. Assessment functionality.
+8. Tests performed.
+9. Any remaining limitations.
+10. How to run the application locally.
+
+The final result must be a professional, functional, scalable cybersecurity learning platform—not merely a website design.

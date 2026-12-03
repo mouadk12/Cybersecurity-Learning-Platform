@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom properties for the cybersecurity design system */
+:root {
+  /* Color palette from prompt.txt specification */
+  --color-domain-01: #1e293b; /* Security Fundamentals - Deep navy */
+  --color-domain-02: #0f172a; /* Network Security - Darker navy */
+  --color-domain-03: #1e293b; /* SOC - Navy */
+  --color-domain-04: #0f172a; /* Web Security - Navy */
+  --color-domain-05: #1e293b; /* Vulnerability Mgmt - Navy */
+  --color-domain-06: #0f172a; /* DFIR - Navy */
+  --color-domain-07: #1e293b; /* Threat Intel - Navy */
+  --color-domain-08: #0f172a; /* Endpoint - Navy */
+  --color-domain-09: #1e293b; /* IAM - Navy */
+  --color-domain-10: #0f172a; /* Crypto - Navy */
+  --color-domain-11: #1e293b; /* Cloud - Navy */
+  --color-domain-12: #0f172a; /* Automation - Navy */
+
+  /* Accent colors */
+  --color-accent: #3b82f6; /* Primary blue */
+  --color-accent-secondary: #06b6d4; /* Cyan secondary */
+  --color-success: #10b981; /* Green for completed */
+  --color-warning: #f59e0b; /* Amber for pending */
+  --color-error: #ef4444; /* Red for errors */
+
+  /* Theme colors */
+  --background: #0f172a; /* Deep navy background */
+  --foreground: #f1f5f9; /* Light text */
+  --muted-foreground: #94a3b8; /* Muted text */
+  --muted-background: #1e293b; /* Muted surfaces */
+  --border: #334155; /* Border color */
+  --header: #0f172a; /* Header surface */
+
+  /* Interactive states */
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+
+  /* RGB channel variants used by Tailwind opacity utilities */
+  --background-rgb: 15 23 42;
+  --foreground-rgb: 241 245 249;
+  --border-rgb: 51 65 85;
+  --header-rgb: 15 23 42;
+  --muted-background-rgb: 30 41 59;
+  --muted-foreground-rgb: 148 163 184;
+  --primary-rgb: 59 130 246;
+  --primary-foreground-rgb: 255 255 255;
+  --secondary-rgb: 6 182 212;
+  --accent-rgb: 59 130 246;
+  --success-rgb: 16 185 129;
+  --success-foreground-rgb: 255 255 255;
+  --warning-rgb: 245 158 11;
+  --warning-foreground-rgb: 15 23 42;
+  --error-rgb: 239 68 68;
+}
+
+/* Dark theme (default) */
+.dark {
+  --background: #0f172a;
+  --foreground: #f1f5f9;
+  --muted-foreground: #94a3b8;
+  --muted-background: #1e293b;
+  --border: #334155;
+}
+
+/* Light theme */
+.light {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --muted-foreground: #64748b;
+  --muted-background: #e2e8f0;
+  --border: #cbd5e1;
+  --header: #f1f5f9;
+
+  --background-rgb: 248 250 252;
+  --foreground-rgb: 15 23 42;
+  --border-rgb: 203 213 225;
+  --header-rgb: 241 245 249;
+  --muted-background-rgb: 226 232 240;
+  --muted-foreground-rgb: 100 116 139;
+  --primary-rgb: 37 99 235;
+  --primary-foreground-rgb: 255 255 255;
+  --secondary-rgb: 8 145 178;
+  --accent-rgb: 37 99 235;
+  --success-rgb: 5 150 105;
+  --success-foreground-rgb: 255 255 255;
+  --warning-rgb: 217 119 6;
+  --warning-foreground-rgb: 15 23 42;
+  --error-rgb: 220 38 38;
+}
+
+/* Base styles */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--muted-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-foreground);
+}
